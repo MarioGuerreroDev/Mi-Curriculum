@@ -1,3 +1,4 @@
+
 @page {
   size: A4;
   margin: 0;
@@ -155,16 +156,57 @@ ul {
   transform: scale(1.1);
 }
 
-/* ===== RESPONSIVE REAL (ESCALADO) ===== */
+/* ===== RESPONSIVE MÓVIL (una columna, centrado, sin escalar) ===== */
 @media (max-width: 768px) {
-  body {
-    background: #e7e7e7;
+  .cv {
+    width: 100%;
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+    box-shadow: none;
+    margin: 0;
   }
 
-  .cv {
-    width: 210mm;
-    transform: scale(0.58);
-    transform-origin: top center;
-    margin-top: 10px;
+  .left {
+    padding: 28px 20px;
+    gap: 28px;
+  }
+
+  .right {
+    padding: 28px 20px 40px;
+  }
+
+  .name {
+    font-size: 28px;
+    letter-spacing: -0.5px;
+    overflow-wrap: anywhere;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .block {
+    margin-top: 30px;
+  }
+
+  .block-title {
+    font-size: 17px;
+  }
+
+  .contact-item {
+    overflow-wrap: anywhere;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #subrayadoRojo {
+    padding: 3px 0;
+    overflow-wrap: anywhere;
+  }
+
+  #subrayadoRojo:hover {
+    transform: none;
   }
 }
